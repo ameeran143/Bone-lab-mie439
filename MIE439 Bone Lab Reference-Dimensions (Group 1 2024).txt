@@ -1,0 +1,17 @@
+Water-Treated
+Mass = 0.89 g
+Volume = 0.7 mL
+Outer diameter = 5.215 mm
+Thickness = 3.375 mm
+	
+Vinegar-Treated	
+Mass = 1.37 g
+Volume = 1.0 mL
+Outer diameter = 6.71 mm
+Thickness = 2.695 mm
+
+Bleach-Treated
+Mass = 0.74 g
+Volume = 0.6 mL
+Outer diameter = 5.275 mm
+Thickness = 3.345 mm	
